@@ -1,0 +1,15 @@
+# Ignore target directory (build artifacts)
+target/
+
+# Ignore IDE-specific files
+*.classpath
+*.project
+.settings/
+bin/
+
+# Ignore application.properties (config file with sensitive info)
+/src/main/resources/application.properties
+/target/classes/application.properties
+
+# Optionally, ignore all properties files (if appropriate)
+# *.properties
